@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/AIDataEngineer.iml" filepath="$PROJECT_DIR$/.idea/AIDataEngineer.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Redshift/Redshift.iml" filepath="$PROJECT_DIR$/Redshift/Redshift.iml" />
     </modules>
   </component>
 </project>
